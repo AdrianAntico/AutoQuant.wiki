@@ -3,25 +3,7 @@
 * * *
 **     ****   ****                                   **
 
-# ** Business Plan                                                         ****.**
-
-1. **Target Market**
-
-2. **Product Justification**
-
-3. **Product Capabilities**
-
-4. **Competition Analysis**
-
-5. **Pitch Decks**
-
-    1. [https://www.quora.com/Whats-the-best-VC-pitch-deck](https://www.quora.com/Whats-the-best-VC-pitch-deck)
-
-    2. [http://bestpitchdecks.com/](http://bestpitchdecks.com/)
-
-    3. [https://populr.me/](https://populr.me/)
-
-# ** EDA Tools                                                                ****.**
+# **EDA Tools**
 
 1. **Column-Based Evaluation**
 
