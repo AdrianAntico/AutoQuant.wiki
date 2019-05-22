@@ -157,7 +157,7 @@
 
     56. ParDepCalPlots()
 
-16. **Records****-Based**
+16. **Records-Based**
 
     57. AutoLIME
 
