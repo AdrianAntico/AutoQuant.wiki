@@ -23,7 +23,7 @@
 
     5. AutoTrendAnalysis
 
-# ** Feature Engineering Tools                                     ****.**
+# **Feature Engineering Tools**
 
 5. **Row-Based Information Extraction**
 
@@ -55,7 +55,7 @@
 
     17. AutoTopicModeler
 
-# ** Unsupervised Learning Tools                               ****.**
+# **Unsupervised Learning Tools**
 
 8. **Row-Based**
 
@@ -83,7 +83,7 @@
 
     27. Google Anom Detection: https://support.google.com/analytics/answer/7507748
 
-# ** Supervised Learning Tools                                    ****.**
+# **Supervised Learning Tools**
 
 11. **CPU-Based**
 
@@ -137,7 +137,7 @@
 
     51. AutoLightGBMMultiClass
 
-# ** Model Evaluation                                                    ****.**
+# **Model Evaluation**
 
 13. **Performance-Based Measurement**
 
@@ -151,7 +151,7 @@
 
     55. CollapsedGibbsSampler - uncertainty modeling simulation
 
-# ** Model Interpretation                                               ****.**
+# **Model Interpretation**
 
 15. **Aggregate-Based**
 
@@ -165,7 +165,7 @@
 
     59. AutoInfluentialPoints
 
-# ** Inference Tools                                                       ****.**
+# **Inference Tools**
 
 17. **AB Testing**
 
@@ -185,7 +185,7 @@
 
     65. AutoAssumptionTesting
 
-# ** Visualization and GUI Tools                                   ****.**
+# **Visualization and GUI Tools**
 
 20. **Formatting**
 
@@ -194,35 +194,3 @@
     67. RemixTheme()
 
     68. multiPlot()
-
-# ** Integration & BI Tools                                             ****.**
-
-21. **Storage Related**
-
-    69. AutoCaching
-
-    70. AutoDBConnect
-
-    71. AutoModelLogger
-
-22. **Integration Related**
-
-    72. API
-
-    73. Batch Predictions
-
-    74. POJOs/model objects
-
-    75. Cloud
-
-# ** UI Development                                                      ****.**
-
-23. **Functionality**
-
-24. **Flow**
-
-25. **Design**
-
-26. **??**
-
-
