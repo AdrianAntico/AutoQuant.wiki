@@ -1,4 +1,4 @@
-**RemixAutoML**
+**RemixAutoML - function names with () at the end are complete; otherwise they are on the roadmap**
 
 * * *
 **     ****   ****                                   **
@@ -7,191 +7,191 @@
 
 1. **Column-Based Evaluation**
 
-    1. ProblematicFeatures()
+    ProblematicFeatures()
 
 2. **Row-Based Evaluation**
 
-    2. ProblematicRecords()
+    ProblematicRecords()
 
-    3. AutoSummaryAnalyis
+    AutoSummaryAnalyis
 
 3. **Text-Based Evaluation**
 
-    4. AutoWordFreq()
+    AutoWordFreq()
 
 4. **Time-Based Evaluation**
 
-    5. AutoTrendAnalysis
+    AutoTrendAnalysis
 
 # **Feature Engineering Tools**
 
 5. **Row-Based Information Extraction**
 
-    6. GDL_Feature_Engineering()
+    GDL_Feature_Engineering()
 
-    7. FAST_GDL_Feature_Engineering()
+    FAST_GDL_Feature_Engineering()
 
-    8. DT_GDL_Feature_Engineering()
+    DT_GDL_Feature_Engineering()
 
-    9. Scoring_GDL_Feature_Engineering()
+    Scoring_GDL_Feature_Engineering()
 
-    10. AutoDataPartition()
+    AutoDataPartition()
 
 6. **Column-Based Information Extraction**
 
-    10. ModelDataPrep()
+    ModelDataPrep()
 
-    11. DummifyDT
+    DummifyDT
 
-    12. AutoRecomDataCreate()
+    AutoRecomDataCreate()
 
-    13. CreateCalendarVariables()
+    CreateCalendarVariables()
 
-    14. CardinalityReduction - group rare levels, statistical tests to combine, muliclass-model-based using other surrounding features / eliminate unpredictable levels
+    CardinalityReduction - group rare levels, statistical tests to combine, muliclass-model-based using other surrounding features / eliminate unpredictable levels
 
 
 7. **Text-Based Column Extraction**
 
-    16. AutoWord2VecModeler()
+    AutoWord2VecModeler()
 
-    17. AutoTopicModeler
+    AutoTopicModeler
 
 # **Unsupervised Learning Tools**
 
 8. **Row-Based**
 
-    18. AutoKMeans()
+    AutoKMeans()
 
-    19. AutoIsolationForest - see ProblematicRecords() in EDA - maybe it belongs here?
+    AutoIsolationForest - see ProblematicRecords() in EDA - maybe it belongs here?
 
-    20. AutoGraphNetworks
+    AutoGraphNetworks
 
 9. **Column-Based**
 
-    21. AutoHierarchicalClustering
+    AutoHierarchicalClustering
 
-    22. AutoPCA
+    AutoPCA
 
-    23. AutoGLRM
+    AutoGLRM
 
 10. **Autonomous Anomaly Detection**
 
-    24. ResidualOutliers()
+    ResidualOutliers()
 
-    25. GenTSAnomVars()
+    GenTSAnomVars()
 
-    26. AutoH2OAnomalyDetection
+    AutoH2OAnomalyDetection
 
-    27. Google Anom Detection: https://support.google.com/analytics/answer/7507748
+    Google Anom Detection: https://support.google.com/analytics/answer/7507748
 
 # **Supervised Learning Tools**
 
 11. **CPU-Based**
 
-    28. AutoH2OModeler()
+    AutoH2OModeler()
 
-    29. AutoH2OScoring()
+    AutoH2OScoring()
 
-    30. AutoH2oGBMRegression()
+    AutoH2oGBMRegression()
 
-    31. AutoH2oDFRRegression()
+    AutoH2oDFRRegression()
 
-    32. AutoH2oGBMClassifier()
+    AutoH2oGBMClassifier()
 
-    33. AutoH2oDFRClassifier()
+    AutoH2oDFRClassifier()
 
-    34. AutoH2oGBMMultiClass()
+    AutoH2oGBMMultiClass()
 
-    35. AutoH2oDFRMultiClass()
+    AutoH2oDFRMultiClass()
 
-    36. AutoTS()
+    AutoTS()
 
-    37. AutoNLS()
+    AutoNLS()
 
-    38. AutoRecommender()
+    AutoRecommender()
 
-    39. AutoRecommenderScoring()
+    AutoRecommenderScoring()
 
-    40. AutoRFMT
+    AutoRFMT
 
-    41. AutoAttribution
+    AutoAttribution
 
 12. **GPU-Based**
 
-    42. AutoCatBoostRegression()
+    AutoCatBoostRegression()
 
-    43. AutoCatBoostClassifier()
+    AutoCatBoostClassifier()
 
-    44. AutoCatBoostMultiClass()
+    AutoCatBoostMultiClass()
 
-    45. AutoXGBoostRegression()
+    AutoXGBoostRegression()
 
-    46. AutoXGBoostClassifier()
+    AutoXGBoostClassifier()
 
-    47. AutoXGBoostMultiClass()
+    AutoXGBoostMultiClass()
 
-    48. AutoMLTimeSeries - machine learning based time series forecasting
+    AutoMLTimeSeries - machine learning based time series forecasting
 
-    49. AutoLightGBMRegression
+    AutoLightGBMRegression
 
-    50. AutoLightGBMClassifier
+    AutoLightGBMClassifier
 
-    51. AutoLightGBMMultiClass
+    AutoLightGBMMultiClass
 
 # **Model Evaluation**
 
 13. **Performance-Based Measurement**
 
-    52. EvalPlot()
+    EvalPlot()
 
 14. **Post-Model-Based Optimization**
 
-    53. threshOptim()
+    threshOptim()
 
-    54. RedYellowGreen()
+    RedYellowGreen()
 
-    55. CollapsedGibbsSampler - uncertainty modeling simulation
+    CollapsedGibbsSampler - uncertainty modeling simulation
 
 # **Model Interpretation**
 
 15. **Aggregate-Based**
 
-    56. ParDepCalPlots()
+    ParDepCalPlots()
 
 16. **Records-Based**
 
-    57. AutoLIME
+    AutoLIME
 
-    58. AutoReasonCodes
+    AutoReasonCodes
 
-    59. AutoInfluentialPoints
+    AutoInfluentialPoints
 
 # **Inference Tools**
 
 17. **AB Testing**
 
-    60. AutoParametricTesting
+    AutoParametricTesting
 
-    61. AutoNonParametricTesting
+    AutoNonParametricTesting
 
-    62. AutoSampleSizeAndPower
+    AutoSampleSizeAndPower
 
-    63. AutoBandit
+    AutoBandit
 
 18. **Experimental Design**
 
-    64. AutoVarianceInjection
+    AutoVarianceInjection
 
 19. **Explanatory Modeling Checks**
 
-    65. AutoAssumptionTesting
+    AutoAssumptionTesting
 
 # **Visualization and GUI Tools**
 
 20. **Formatting**
 
-    66. ChartTheme()
+    ChartTheme()
 
-    67. RemixTheme()
+    RemixTheme()
 
-    68. multiPlot()
+    multiPlot()
