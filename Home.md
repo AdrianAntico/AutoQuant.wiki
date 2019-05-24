@@ -13,7 +13,7 @@
 
     ProblematicRecords()
 
-    AutoSummaryAnalyis
+    AutoSummaryAnalysis
 
 3. **Text-Based Evaluation**
 
