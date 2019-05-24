@@ -35,6 +35,8 @@
 
     9. Scoring_GDL_Feature_Engineering()
 
+    10. AutoDataPartition()
+
 6. **Column-Based Information Extraction**
 
     10. ModelDataPrep()
@@ -43,11 +45,10 @@
 
     12. AutoRecomDataCreate()
 
-    13. AutoDataPartition()
+    13. CreateCalendarVariables()
 
     14. CardinalityReduction - group rare levels, statistical tests to combine, muliclass-model-based using other surrounding features / eliminate unpredictable levels
 
-    15. CreateCalendarVars
 
 7. **Text-Based Column Extraction**
 
