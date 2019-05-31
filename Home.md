@@ -41,7 +41,7 @@
 
     ModelDataPrep()
 
-    DummifyDT
+    DummifyDT()
 
     AutoRecomDataCreate()
 
@@ -138,6 +138,12 @@
 
     AutoLightGBMMultiClass
 
+Scoring Functions
+    AutoH2OScoring()
+    AutoH2oMLScoring()
+    AutoCatBoostScoring()
+    AutoXGBoostScoring()
+    
 # **Model Evaluation**
 
 13. **Performance-Based Measurement**
