@@ -105,6 +105,8 @@
     AutoH2oDFRMultiClass()
 
     AutoTS()
+    
+    AutoMLTS()
 
     AutoNLS()
 
