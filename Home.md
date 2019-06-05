@@ -106,8 +106,6 @@
 
     AutoTS()
     
-    AutoMLTS()
-
     AutoNLS()
 
     AutoRecommender()
@@ -132,7 +130,7 @@
 
     AutoXGBoostMultiClass()
 
-    AutoMLTimeSeries - machine learning based time series forecasting
+    AutoMLTS()
 
     AutoLightGBMRegression
 
