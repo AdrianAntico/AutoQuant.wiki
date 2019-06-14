@@ -124,6 +124,8 @@
 
     AutoCatBoostMultiClass()
 
+    AutoCatBoostHurdleModel()
+
     AutoXGBoostRegression()
 
     AutoXGBoostClassifier()
