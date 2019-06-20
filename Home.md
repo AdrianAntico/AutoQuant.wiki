@@ -116,6 +116,14 @@
 
     AutoRecommenderScoring()
 
+    AutoH2oGBMCARMA
+
+    AutoH2oDRFCARMA
+
+    AutoH2oGBMHurdleModel
+
+    AutoH2oDRFHurdleModel
+
     AutoRFMT
 
     AutoAttribution
@@ -136,13 +144,11 @@
 
     AutoXGBoostMultiClass()
 
-    AutoMLTS()
+    AutoCatBoostCARMA()
 
-    AutoLightGBMRegression
+    AutoXGBoostCARMA
 
-    AutoLightGBMClassifier
-
-    AutoLightGBMMultiClass
+    AutoXGBoostHurdleModel
 
 Scoring Functions
     AutoH2OScoring()
