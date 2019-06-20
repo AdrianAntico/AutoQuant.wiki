@@ -36,11 +36,7 @@
     Scoring_GDL_Feature_Engineering()
 
     AutoDataPartition()
-
-    AutoTransformationCreate()
-
-    AutoTransformationScore()
-
+    
 6. **Column-Based Information Extraction**
 
     ModelDataPrep()
@@ -51,9 +47,13 @@
 
     CreateCalendarVariables()
 
+    AutoTransformationCreate()
+
+    AutoTransformationScore()
+
     CardinalityReduction - group rare levels, statistical tests to combine, muliclass-model-based using other surrounding features / eliminate unpredictable levels
 
-
+    
 7. **Text-Based Column Extraction**
 
     AutoWord2VecModeler()
