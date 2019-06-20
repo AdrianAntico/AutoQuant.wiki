@@ -37,6 +37,10 @@
 
     AutoDataPartition()
 
+    AutoTransformationCreate()
+
+    AutoTransformationScore()
+
 6. **Column-Based Information Extraction**
 
     ModelDataPrep()
